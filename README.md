@@ -1,3 +1,4 @@
+
 # Retail Sales Performance & Trend Analysis
 
 ## Project Overview
@@ -48,7 +49,7 @@
 
   <img width="2277" height="930" alt="Gross Margin" src="https://github.com/user-attachments/assets/5cdce51f-d652-44e7-acec-db734b07ea68" />
 
-  * *Even with the seasonality dip the gross margin is around 58%-60% in the month of april*
+  * *Even with the seasonality dip the gross margin is around 58%-60% in the month of April*
 
 * **Top contributors of revenue generation by categories & sub-categories**
 
@@ -60,10 +61,15 @@
      Refrigerators, Washers & Dryers, Digital  SLR Cameras, Monitors make the 80% contributor.*
 * **Decrease in Gross  Profit & Revenue after 2019**
 
-<img width="2745" height="813" alt="gross profit 2" src="https://github.com/user-attachments/assets/d20e5d9c-1204-4246-89ee-06925fdd636c" />
-<img width="2843" height="919" alt="Revenue2" src="https://github.com/user-attachments/assets/1d4de6fd-bc48-46df-9dea-d8cacf8d4839" />
-<img width="2843" height="919" alt="Revenue by year" src="https://github.com/user-attachments/assets/42949556-531f-4c31-a314-b98daa2119c4" />
+  
+  <img width="2745" height="813" alt="gross profit 2" src="https://github.com/user-attachments/assets/d20e5d9c-1204-4246-89ee-06925fdd636c" />
+  <img width="2843" height="919" alt="Revenue2" src="https://github.com/user-attachments/assets/ca39042f-1cc6-4708-af3b-8db6744a52cf" />
+  <img width="2843" height="919" alt="Revenue by year" src="https://github.com/user-attachments/assets/42949556-531f-4c31-a314-b98daa2119c4" />
 
+  * *After 2019 gross profit and revenue decreased by 49%*
+  * *From 3rd chart we can see the January & February of 2020 had better start than previous years but from March it decline,
+      it was also during this time the lockdown started. So, it is clearly evident Covid has majorly effected the business.*
+    
   
 
 
