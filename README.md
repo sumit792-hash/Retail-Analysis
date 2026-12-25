@@ -6,7 +6,9 @@
   * *Analyze the revenue trend*
   * *Find top revenue generators by categories & sub-categories*  
 * **Dataset:** https://mavenanalytics.io/data-playground/global-electronics-retailer
-
+  * *Dataset summary: The dataset contains customers, products, sales, stores data from January, 2016 - February, 2021.
+    The data_dictionary.csv has the definitions of the data. We wont be using exchange_rates.csv because we will be calculating
+    all in U.S.($) & since the 2021 data has only January & February data we will ignore it for the analysis.*
 ---  
 
 ## 📊 Dashboard Preview
@@ -72,4 +74,4 @@
     
 ## 💡 Business Recommendations  
 * **Order less stocks leading to the seasonal dip month. Have a limited off season offers & discounted bundles to get the cash coming.**
-* **For Covid expand the online market give attractive offers to attract customers**
+* **For Covid expand the online market give attractive offers to attract customers.**
