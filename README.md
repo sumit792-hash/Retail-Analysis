@@ -70,6 +70,6 @@
   * *From 3rd chart we can see the January & February of 2020 had better start than previous years but from March it decline,
       it was also during this time the lockdown started. So, it is clearly evident Covid has majorly effected the business.*
     
-  
-
-
+## 💡 Business Recommendations  
+* **Order less stocks leading to the seasonal dip month. Have a limited off season offers & discounted bundles to get the cash coming.**
+* **For Covid expand the online market give attractive offers to attract customers**
