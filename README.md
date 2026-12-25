@@ -44,7 +44,7 @@
 
   * *Through 2016-2020 both the revenue & units sold  dips by 91% & 91.6% respectively in april.*
 
-* **Impact of seasonality in gross margin**
+* **Impact on  gross margin due to seasonality**
 
   <img width="2277" height="930" alt="Gross Margin" src="https://github.com/user-attachments/assets/5cdce51f-d652-44e7-acec-db734b07ea68" />
 
@@ -52,12 +52,17 @@
 
 * **Top contributors of revenue generation by categories & sub-categories**
 
-<img width="1631" height="742" alt="category pareto chart" src="https://github.com/user-attachments/assets/c4fd0d9e-b118-41f2-8e3b-38edd6187520" />
-<img width="2365" height="993" alt="subcategory pareto chart" src="https://github.com/user-attachments/assets/c3854e1b-9e00-4c26-9afb-debe6db31e70" />
+  <img width="1631" height="742" alt="category pareto chart" src="https://github.com/user-attachments/assets/c4fd0d9e-b118-41f2-8e3b-38edd6187520" />
+  <img width="2365" height="993" alt="subcategory pareto chart" src="https://github.com/user-attachments/assets/c3854e1b-9e00-4c26-9afb-debe6db31e70" />
  
- * *Category wise Computers, Home Appliances, Cameras & Camcorders, Cell Phones , TV & Video contribute 80% of revenue generation*
- *  *Sub-Category wise Desktops, Televisions, Projectors & Screens, Water Heaters, Camcorders, Laptops, Movie DVD, Touch Screen Phones, Smart phones & PDAs,
-    Refrigerators, Washers & Dryers, Digital  SLR Cameras, Monitors make the 80% contributor.*
+  * *Category wise Computers, Home Appliances, Cameras & Camcorders, Cell Phones , TV & Video contribute 80% of revenue generation*
+  *  *Sub-Category wise Desktops, Televisions, Projectors & Screens, Water Heaters, Camcorders, Laptops, Movie DVD, Touch Screen Phones, Smart phones & PDAs,
+     Refrigerators, Washers & Dryers, Digital  SLR Cameras, Monitors make the 80% contributor.*
+* **Decrease in Gross  Profit & Revenue after 2019**
+
+<img width="2745" height="813" alt="gross profit 2" src="https://github.com/user-attachments/assets/d20e5d9c-1204-4246-89ee-06925fdd636c" />
+<img width="2843" height="919" alt="Revenue2" src="https://github.com/user-attachments/assets/1d4de6fd-bc48-46df-9dea-d8cacf8d4839" />
+<img width="2843" height="919" alt="Revenue by year" src="https://github.com/user-attachments/assets/42949556-531f-4c31-a314-b98daa2119c4" />
 
   
 
