@@ -33,4 +33,32 @@
 
 * **Used Pivot Tables to summarize the data & DAX like 'SUMX', 'DIVIDE' for further Calculations**
 
+## 📊 Key Insights & Findings
+
+* **Seasonal Trends:**
+ 
+   <img width="2843" height="919" alt="Revenue by year" src="https://github.com/user-attachments/assets/44b94e09-d890-480e-9974-8f144dd70b00" />
+   <img width="1793" height="993" alt="unit sold" src="https://github.com/user-attachments/assets/aa9c6451-d405-47e2-a1f5-114e97f394fa" />
+
+  
+
+  * *Through 2016-2020 both the revenue & units sold  dips by 91% & 91.6% respectively in april.*
+
+* **Impact of seasonality in gross margin**
+
+  <img width="2277" height="930" alt="Gross Margin" src="https://github.com/user-attachments/assets/5cdce51f-d652-44e7-acec-db734b07ea68" />
+
+  * *Even with the seasonality dip the gross margin is around 58%-60% in the month of april*
+
+* **Top contributors of revenue generation by categories & sub-categories**
+
+<img width="1631" height="742" alt="category pareto chart" src="https://github.com/user-attachments/assets/c4fd0d9e-b118-41f2-8e3b-38edd6187520" />
+<img width="2365" height="993" alt="subcategory pareto chart" src="https://github.com/user-attachments/assets/c3854e1b-9e00-4c26-9afb-debe6db31e70" />
+ 
+ * *Category wise Computers, Home Appliances, Cameras & Camcorders, Cell Phones , TV & Video contribute 80% of revenue generation*
+ *  *Sub-Category wise Desktops, Televisions, Projectors & Screens, Water Heaters, Camcorders, Laptops, Movie DVD, Touch Screen Phones, Smart phones & PDAs,
+    Refrigerators, Washers & Dryers, Digital  SLR Cameras, Monitors make the 80% contributor.*
+
+  
+
 
